@@ -55,7 +55,10 @@ Para testar o protótipo e reproduzir os cenários de eficiência energética, s
 ### Comandos de Operação (Monitor Serial):
 * **`+` (Adicionar Carro):** Simula a entrada de um veículo. Observe os LEDs acendendo e o sistema recalculando a divisão de energia.
 * **`-` (Remover Carro):** Simula a saída do veículo e liberação da vaga.
-* **`s` (Status Solar):** Força a leitura do status da placa solar. 
+* **`s` (Status Solar):** Força a leitura do status da placa solar.
+* 
+* <img width="377" height="115" alt="image" src="https://github.com/user-attachments/assets/9199a459-7f22-4644-8316-31a0fd9d12c6" />
+
 
 ### Demonstração de Sustentabilidade:
 Durante a simulação rodando, clique em uma das Placas Solares no cenário, arraste o controle de "luz do sol" para o nível máximo e digite `s` no Monitor Serial. O sistema reconhecerá o "clima ensolarado" e exibirá a mensagem de ativação da energia limpa, reduzindo o valor da tarifa em tempo real.
