@@ -8,7 +8,7 @@
 * **Kenichi Caio Yamamoto** — RM: 569815
 
 **Turma:** 1CCPK  
-**Disciplina:** [Nome da sua disciplina]  
+**Disciplina:** SERS - André Tritiack
 **Contexto:** Sprint 2 - Prova de Conceito Funcional (Hardware e IoT)
 
 ---
